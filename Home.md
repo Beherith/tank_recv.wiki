@@ -9,4 +9,4 @@ Todo:
 7. Beef up the charging resistor to allow higher charging currents
 8. Move the ATMEGA forward to allow permanent connection via USB
 9. Add a dc/dc converter to supply power to the RASPI
-10. 
+10. Allow changing the default channel, and channel scanning to the reciever
